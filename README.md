@@ -40,6 +40,12 @@ Durante o curso, foram desenvolvidos projetos para simular cenários reais de am
 
 ---
 
+## 📁 Estrutura de Pastas
+
+* `Desafio 1 - phishing`: desafio1.md | captura.png | site.png
+
+---
+
 ## 🚀 Como Utilizar
 
 1. **Clone este repositório:**
