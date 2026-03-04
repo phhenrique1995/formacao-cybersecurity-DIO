@@ -43,6 +43,7 @@ Durante o curso, foram desenvolvidos projetos para simular cenários reais de am
 ## 📁 Estrutura de Pastas
 
 * `Desafio 1 - phishing`: desafio1.md | captura.png | site.png
+* `Desafio 2 - ransomware`: decrypter.py | encrypter.py | teste.txt
 
 ---
 
